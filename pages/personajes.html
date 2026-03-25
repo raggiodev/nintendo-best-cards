@@ -1,53 +1,44 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personajes - Nintendo Best Cards</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personajes - Nintendo Best Cards</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/webp">
 </head>
-
 <body>
-    <header>
-        <div class="logo">
-            <img src="../assets/logo-nintendo.png" alt="Nintendo Logo" />
-            <h1>Nintendo Best Cards</h1>
-        </div>
-    </header>
-    <div class="container">
-        <nav>
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="franquicias.html">Franquicias</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-        <main>
-            <section id="personajes">
-                <h2>PERSONAJES</h2>
-                <p>Todas las cartas de los personajes de las franquicias de "Nintendo".</p>
-            </section>
-            <section>
-                <div class="gridito">
-                    <div class="mariolo">
-                        <h2>Super Mario</h2>
-                        <ul>
-                            <a href="#veremos"><li>Mario</li></a>
-                            <a href="#veremos"><li>Luigi</li></a>
-                            <a href="#veremos"><li>Yoshi</li></a>
-                            <a href="#veremos"><li>Peach</li></a>
-                            <a href="#veremos"><li>Koopa</li></a>
-                            <a href="#veremos"><li>Bowser</li></a>
-                        </ul>
-                    </div>
-                </div>
-            </section>
-        </main>
+  <header>
+    <div class="logo">
+      <img src="../assets/logo-nintendo.png" alt="Nintendo Logo">
+      <h1>Nintendo Best Cards</h1>
     </div>
+  </header>
 
-    <script type="module" src="./app.js"></script>
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a data-page="index.html" href="../index.html">Inicio</a></li>
+        <li><a data-page="franquicias.html" href="franquicias.html">Franquicias</a></li>
+        <li><a data-page="personajes.html" href="personajes.html">Personajes</a></li>
+        <li><a data-page="contacto.html" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <h2>Personajes</h2>
+        <p>Descubrí héroes y villanos memorables de las franquicias de Nintendo.</p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Colección de personajes</h2>
+        <div class="card-container" data-personajes-lista></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../app.js"></script>
 </body>
 </html>

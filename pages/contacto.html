@@ -1,38 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto - Nintendo Best Cards</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Nintendo Best Cards</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/webp">
 </head>
-
 <body>
-    <header>
-        <div class="logo">
-            <img src="../assets/logo-nintendo.png" alt="Nintendo Logo" />
-            <h1>Nintendo Best Cards</h1>
-        </div>
-    </header>
-    <div class="container">
-        <nav>
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="franquicias.html">Franquicias</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-        <main>
-            <section id="contacto">
-                <h2>CONTACTO</h2>
-                <p>Contacta a los desarrolladores.</p>
-            </section>
-        </main>
+  <header>
+    <div class="logo">
+      <img src="../assets/logo-nintendo.png" alt="Nintendo Logo">
+      <h1>Nintendo Best Cards</h1>
     </div>
+  </header>
 
-    <script type="module" src="./app.js"></script>
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a data-page="index.html" href="../index.html">Inicio</a></li>
+        <li><a data-page="franquicias.html" href="franquicias.html">Franquicias</a></li>
+        <li><a data-page="personajes.html" href="personajes.html">Personajes</a></li>
+        <li><a data-page="contacto.html" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <h2>Contacto</h2>
+        <p>¿Querés sumar una franquicia o reportar una mejora? Escribinos.</p>
+      </section>
+
+      <section class="contact-card">
+        <form data-contact-form>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="consulta">Consulta</label>
+            <textarea id="consulta" name="consulta" rows="5" required></textarea>
+          </div>
+
+          <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <p class="feedback" data-contact-feedback aria-live="polite"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../app.js"></script>
 </body>
 </html>
