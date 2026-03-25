@@ -1,38 +1,47 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nintendo Best Cards</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="shortcut icon" href="./assets/mario-n64.webp" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nintendo Best Cards</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="shortcut icon" href="./assets/mario-n64.webp" type="image/webp">
 </head>
-
 <body>
-    <header>
-        <div class="logo">
-            <img src="assets/logo-nintendo.png" alt="Nintendo Logo" />
-            <h1>Nintendo Best Cards</h1>
-        </div>
-    </header>
-    <div class="container">
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="pages/franquicias.html">Franquicias</a></li>
-                <li><a href="pages/personajes.html">Personajes</a></li>
-                <li><a href="pages/contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-        <main>
-            <section id="inicio">
-                <h2>Bienvenido a Nintendo Best Cards</h2>
-                <p>Explora nuestra colección de cartas con tus personajes favoritos de "Nintendo".</p>
-            </section>
-        </main>
+  <header>
+    <div class="logo">
+      <img src="assets/logo-nintendo.png" alt="Nintendo Logo">
+      <h1>Nintendo Best Cards</h1>
     </div>
+  </header>
 
-    <script type="module" src="./app.js"></script>
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a data-page="index.html" href="index.html">Inicio</a></li>
+        <li><a data-page="franquicias.html" href="pages/franquicias.html">Franquicias</a></li>
+        <li><a data-page="personajes.html" href="pages/personajes.html">Personajes</a></li>
+        <li><a data-page="contacto.html" href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="inicio" class="hero">
+        <h2>Bienvenido a Nintendo Best Cards</h2>
+        <p>
+          Explorá nuestra colección de franquicias y personajes icónicos de Nintendo.
+          Este proyecto ahora incluye secciones completas, navegación activa y contenido dinámico.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Personajes destacados</h2>
+        <div class="card-container" data-destacados></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./app.js"></script>
 </body>
 </html>

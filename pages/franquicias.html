@@ -1,48 +1,44 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Franquicias - Nintendo Best Cards</title>
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Franquicias - Nintendo Best Cards</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="shortcut icon" href="../assets/mario-n64.webp" type="image/webp">
 </head>
-
 <body>
-    <header>
-        <div class="logo">
-            <img src="../assets/logo-nintendo.png" alt="Nintendo Logo" />
-            <h1>Nintendo Best Cards</h1>
-        </div>
-    </header>
-    <div class="container">
-        <nav>
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="franquicias.html">Franquicias</a></li>
-                <li><a href="personajes.html">Personajes</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-        <main>
-            <section id="franquicias">
-                <h2>FRANQUICIAS</h2>
-                <p>Acá encontrarás una lista de las franquicias de "Nintendo".</p>
-            </section>
-            <section>
-                <ul>
-                    <a href="#supermario"><li>Super Mario</li></a>
-                    <a href="#thelegendofzelda"><li>The Legend Of Zelda</li></a>
-                    <a href="#metroid"><li>Metroid</li></a>
-                    <a href="#kirby"><li>Kirby</li></a>
-                    <a href="#donkeykong"><li>Donkey Kong</li></a>
-                    <a href="#pokemon"><li>Pokémon</li></a>
-                </ul>
-            </section>
-        </main>
+  <header>
+    <div class="logo">
+      <img src="../assets/logo-nintendo.png" alt="Nintendo Logo">
+      <h1>Nintendo Best Cards</h1>
     </div>
+  </header>
 
-    <script type="module" src="./app.js"></script>
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a data-page="index.html" href="../index.html">Inicio</a></li>
+        <li><a data-page="franquicias.html" href="franquicias.html">Franquicias</a></li>
+        <li><a data-page="personajes.html" href="personajes.html">Personajes</a></li>
+        <li><a data-page="contacto.html" href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <h2>Franquicias</h2>
+        <p>Conocé las principales sagas que forman parte del universo de Nintendo.</p>
+      </section>
+
+      <section>
+        <h2 class="section-title">Listado completo</h2>
+        <div class="card-container" data-franquicias-lista></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../app.js"></script>
 </body>
 </html>
